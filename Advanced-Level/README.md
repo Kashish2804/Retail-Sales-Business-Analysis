@@ -92,4 +92,3 @@ See:
 - [x] Dashboard documentation (this README + docs/)
 - [x] Business insights
 - [x] Decision-oriented recommendations
-- [x] Tableau workbook (.twbx) — build following the guide, then add to `dashboard/`
