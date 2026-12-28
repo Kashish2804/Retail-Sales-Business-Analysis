@@ -25,9 +25,7 @@ hr-attrition-dashboard/
 │   ├── cleaning_log.txt               # auto-generated log of every cleaning step
 │   ├── kpi_definitions.md             # KPI catalogue with formulas & business purpose
 │   ├── tableau_build_guide.md         # step-by-step dashboard build instructions
-│   └── insights_and_recommendations.md
-├── dashboard/
-│   └── HR_Attrition_Dashboard.twbx    # (you add this after building in Tableau)
+│   └── insights_and_recommendations.md   # (you add this after building in Tableau)
 └── README.md
 ```
 
