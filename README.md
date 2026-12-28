@@ -28,7 +28,7 @@ recommendations — all in a single executed Jupyter notebook.
 → [`Intermediate-Level/README.md`](./Intermediate-Level/README.md)
 
 ## Advanced-Level — HR Attrition & Workforce Analytics Dashboard
-An executive-style Tableau dashboard analyzing employee attrition and workforce health, supported by a complete data-cleaning pipeline, KPI catalogue, business insights and actionable recommendations. → Advanced-Level/README.md
+An executive-style Tableau dashboard analyzing employee attrition and workforce health, supported by a complete data-cleaning pipeline, KPI catalogue, business insights and actionable recommendations.
 → [`Advanced-Level/README.md`](./Advanced-Level/README.md)
 
 ---
