@@ -93,4 +93,3 @@ See:
 - [x] Business insights
 - [x] Decision-oriented recommendations
 - [x] Tableau workbook (.twbx) — build following the guide, then add to `dashboard/`
-- [x] 3–5 min recorded walkthrough video [Watch the video here](https://drive.google.com/file/d/1q3k0CwIwhI1tgamvMlbCwQKSl9380wmF/view?usp=sharing)
